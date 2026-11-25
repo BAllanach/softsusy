@@ -4,7 +4,7 @@
     - Author:      Ben Allanach 
     - Manual:      hep-ph/0104145, Comp. Phys. Comm. 143 (2002) 305 
     - Webpage:     http://hepforge.cedar.ac.uk/softsusy/
-    
+   
     \brief Header file for RP conserving MSSM object including all 
     (real) soft SUSY breaking parameters and (real) SUSY couplings.
     Also contains MssmSoftsusy2 object, which has alternative EWSB

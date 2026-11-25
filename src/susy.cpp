@@ -92,6 +92,7 @@ namespace softsusy {
     tanb = s.tanb;
     g = s.g;
     hVev = s.hVev;
+    mixing = s.mixing;
     return *this;
   }
   
