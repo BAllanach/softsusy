@@ -9243,8 +9243,12 @@ double MssmSoftsusy::piZGT(double p, double q) const { ///! checked 7/6/6
   return ans * e * g / (16.0 * sqr(PI) * cos(thetaWDRbar)); 
 } 
 
- double rho2(double r) {/// checked 
-  if (r <= 1.9)
+ /// O(GF^2 mt^4) Higgs-top correction, hep-ph/9606211 Eqs. (C.7), (C.8).
+ /// The expansions are in (mh/mt)^2, not in mh/mt as written in that paper,
+ /// see Eq. (10b) of hep-ph/9603374 and Eq. (10) of hep-ph/9205238.
+ double rho2(double mhOverMt) {
+  const double r = sqr(mhOverMt);
+  if (mhOverMt <= 1.9)
     return 19.0 - 16.5 * r + 43.0 * sqr(r) / 12.0 + 7.0 / 120.0 * sqr(r) * r -
       PI * sqrt(r) * (4.0 - 1.5 * r + 3.0 / 32.0 * sqr(r) + sqr(r) * r /
 		      256.0) - sqr(PI) * (2.0 - 2.0 * r + 0.5 * sqr(r)) -
