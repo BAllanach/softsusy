@@ -1286,7 +1286,7 @@ namespace softsusy {
   /// Prints out header line for print-short output
   void printShortInitialise();
   /// Two-loop Standard Model corrections to rho parameter
-  double rho2(double r);
+  double rho2(double mhOverMt);
   
   /// For a given trial value of the log of field H2, gives the value of the
   /// potential at the minimum. The following global variables must be set before
